@@ -2,6 +2,10 @@
 
 A responsive, single-page portfolio showcasing my selected projects, professional experience, skills, education, and contact information. Built with React, TypeScript, Vite, and Tailwind CSS.
 
+## Live site
+
+[View the portfolio](https://kavalishivaportfolio.vercel.app/)
+
 ## Features
 
 - Responsive portfolio layout
@@ -9,7 +13,7 @@ A responsive, single-page portfolio showcasing my selected projects, professiona
 - Selected projects with descriptions, technology stacks, and links
 - Professional experience, skills, education, and certifications
 - Contact links and a copy-email button
-- Content maintained in a central data file
+- Portfolio content maintained in a central data file
 
 ## Tech stack
 
@@ -84,11 +88,13 @@ npm run preview
 - Replace the placeholder resume URL in that file with a link to your resume.
 - Adjust styles in `src/index.css` and the relevant component files.
 
-Review the profile and contact details in the portfolio data before publishing the site.
+Review the profile and contact details in the portfolio data before publishing changes.
 
 ## Deployment
 
-This project builds to static files in `dist/`, which can be deployed to a static hosting provider. If deploying to GitHub Pages under a repository subpath, configure Vite’s `base` option in `vite.config.ts` for that path before building.
+This portfolio is hosted on [Vercel](https://vercel.com/). The production site is available at [kavalishivaportfolio.vercel.app](https://kavalishivaportfolio.vercel.app/).
+
+To deploy your own copy, import the repository into Vercel. Vercel can detect the Vite project; use `npm run build` as the build command and `dist` as the output directory.
 
 ## License
 
