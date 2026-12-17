@@ -4,7 +4,7 @@ A responsive, single-page portfolio showcasing my selected projects, professiona
 
 ## Live site
 
-[View the portfolio](https://kavalishivaportfolio.vercel.app/)
+[View the portfolio](https://shivakavali.vercel.app/)
 
 ## Features
 
